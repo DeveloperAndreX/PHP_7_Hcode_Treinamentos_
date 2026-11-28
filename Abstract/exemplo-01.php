@@ -11,7 +11,6 @@ interface Veiculo {
     public function acelerar(string $velocidade);
     public function frenar(string $velocidade);
     public function trocaMarcha(string $marcha);
-    public function setVelocidadeMedia(string $veloci);
     public function getVelocidadeMedia():int;
     
 
@@ -33,12 +32,9 @@ abstract class Automovel implements Veiculo {
         
     }
     //  Getters and Setters:
+
+   
     
-    public function setVelocidadeMedia(string $veloci) {
-        $this->speed = $veloci;
-
-    }
-
     public function getVelocidadeMedia():int{
         return $this->speed;
     }
@@ -46,6 +42,13 @@ abstract class Automovel implements Veiculo {
 }
 
 class DelRey extends Automovel {
+
+    // criando um metodo construtor para Instanciar a Classe DelRey  para funcionar:
+    public function __construct(string $a)
+    {
+        (isset($a)) ? $this->speed = $a: strtoupper("variavel não definida");
+                
+    }
 
     public function empurrar(){
 
@@ -57,7 +60,7 @@ class DelRey extends Automovel {
 
 
 // $carro = new Automovel();
-$carro = new DelRey();
+$carro = new DelRey(100);    //inteiro;
 $carro->acelerar("200");
 echo "<br>";
 $carro->frenar("1");
