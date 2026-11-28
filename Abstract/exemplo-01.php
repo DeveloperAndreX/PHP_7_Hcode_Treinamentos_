@@ -7,8 +7,7 @@
 
 interface Veiculo {
 
-    public int $speed {set;}
-
+    
     public function acelerar(string $velocidade);
     public function frenar(string $velocidade);
     public function trocaMarcha(string $marcha);
@@ -20,7 +19,7 @@ interface Veiculo {
 
 abstract class Automovel implements Veiculo {
     
-    public int $speed;
+    protected int $speed;
 
 
     public function acelerar(string $velocidade){
@@ -33,7 +32,8 @@ abstract class Automovel implements Veiculo {
         echo "O veiculo engatou a marcha: " . $marcha . " a uma velocidade media de: " . $this->speed . "<br";
         
     }
-
+    //  Getters and Setters:
+    
     public function setVelocidadeMedia(string $veloci) {
         $this->speed = $veloci;
 
