@@ -27,5 +27,7 @@ class Cachorro extends Animal {
     }
 }
 
+$pluto = new Cachorro();
+echo $pluto->falar();
 
 ?>
