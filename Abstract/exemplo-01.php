@@ -28,7 +28,7 @@ abstract class Automovel implements Veiculo {
         echo "O veiculo frenou até: " . $velocidade . "KM/h";
     }
     public function trocaMarcha(string $marcha){
-        echo "O veiculo engatou a marcha: " . $marcha . " a uma velocidade media de: " . $this->speed . "<br";
+        echo "O veiculo engatou a marcha: " . $marcha . " a uma velocidade media de: " . $this->speed . "Km/h <br/>";
         
     }
     //  Getters and Setters:
@@ -66,13 +66,5 @@ echo "<br>";
 $carro->frenar("1");
 echo "<br>";
 $carro->trocaMarcha("2");
-
-
-
-
-
-
-
-
 
 ?>
