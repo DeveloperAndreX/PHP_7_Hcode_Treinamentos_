@@ -9,7 +9,7 @@ interface Veiculo {
 
 }
 
-class civic implements Veiculo {
+class Civic implements Veiculo {
 
     public function acelerar($velocidade){
         echo "O veiculo acelerou até: " . $velocidade . "KM/h";
