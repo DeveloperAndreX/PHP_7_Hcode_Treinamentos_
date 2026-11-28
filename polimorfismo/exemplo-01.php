@@ -73,4 +73,7 @@ echo "<br/>";
 echo $ave->mover();
 echo "<br/>";
 
+echo "<hr>";
+
+
 ?>
