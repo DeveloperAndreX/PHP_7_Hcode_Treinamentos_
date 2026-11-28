@@ -15,8 +15,24 @@ abstract class Animal {
         return "Anda";
 
     }
-    
+
 }
+
+class Cachorro extends Animal {
+
+    public function falar(){
+
+        return "late";
+    }
+}
+
+$pluto = new Cachorro();
+$pluto->falar();
+
+
+
+
+
 
 
 
