@@ -7,6 +7,8 @@ class DelRey extends Automovel {
     
     public function empurar(){
 
+    return "Empurrou";
+
 
 
     }
