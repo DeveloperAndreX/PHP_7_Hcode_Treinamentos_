@@ -28,11 +28,4 @@ abstract class Automovel implements Veiculo {
     
 }
 
-
-
-
-
-
-
-
 ?>
