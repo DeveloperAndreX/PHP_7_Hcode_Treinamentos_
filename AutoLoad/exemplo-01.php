@@ -1,12 +1,28 @@
 <?php
-//require_once  "DelRey.php";
-//require_once  "Automovel.php";
+/*
+function __autoload(string $classe){
+    require_once "$classe" . ".php";
+
+}
+*/
+
+spl_autoload_register(function($classe) {
+    // Usa __DIR__ para evitar problemas com diretórios relativos
+    $caminhoArquivo = __DIR__ . "/PHP_7_Zero_ao_Profissional_Hcode_Treinamentos/AutoLoad/" . $classe . ".php";
+
+    if (file_exists($caminhoArquivo)) {
+        require_once $caminhoArquivo;
+    }
+});
+
 spl_autoload_register(function($classe){
 
-    var_dump($classe);
-    
+require_once "$classe" . ".php";
 
 });
+
+
+
 
 $carro = new DelRey("100");
 echo $carro->empurar();
