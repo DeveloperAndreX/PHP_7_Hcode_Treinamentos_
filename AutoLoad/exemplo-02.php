@@ -1,5 +1,7 @@
 <?php
-//funções spl register
+//funções spl register:
+
+// rever o codigo:
 
 function incluirClasses($classe) {
 
