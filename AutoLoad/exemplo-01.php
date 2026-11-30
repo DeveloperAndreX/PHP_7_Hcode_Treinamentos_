@@ -24,6 +24,7 @@ require_once "$classe" . ".php";
 
 
 
+
 $carro = new DelRey("100");
 echo $carro->empurar();
 echo "<br>";
