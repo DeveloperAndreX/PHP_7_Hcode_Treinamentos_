@@ -14,11 +14,4 @@ public function registrarVenda(){
 
 
 
-
-
-
-
-
-
-
 ?>
