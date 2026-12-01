@@ -4,7 +4,7 @@
 $servidor = "localhost";
 $user = "root";
 $senha = "root";
-$db_name = "dbphp7";
+$dbname = "dbphp7";
 $port = 3306;
 
 
