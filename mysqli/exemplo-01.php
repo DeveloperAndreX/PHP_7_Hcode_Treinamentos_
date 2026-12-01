@@ -6,6 +6,7 @@ define('USER','root');
 define('PASSWORD','');
 define('DB_NAME','dbphp7');
 define('PORT',3306);
+
 /*
 $servidor = "localhost";
 $user = "root";
@@ -19,7 +20,7 @@ $conn = new mysqli(SERVER,USER,PASSWORD,DB_NAME,PORT );
 if($conn->connect_error):
     echo strtoupper("fatal Erro!!") . mysqli_connect_errno() . " <br/>" . mysqli_connect_errno();
 else:
-    echo ucwords("Connected to the database successfully!");  
+    echo ucwords("Connected to the database successfully!!");  
 endif;
 
 
