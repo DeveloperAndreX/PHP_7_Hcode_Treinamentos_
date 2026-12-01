@@ -40,6 +40,7 @@ public function setSenha(int $senha){
 
     }
 
+    
     public function __toString()
     {
         return json_encode(array(
