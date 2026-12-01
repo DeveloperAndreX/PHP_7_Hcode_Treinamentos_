@@ -23,5 +23,14 @@ else:
     echo ucwords("Connected to the database successfully!!");  
 endif;
 
+$stmt = $conn->prepare("INSERT INTO tb_usuarios (deslogin, dessenha) VALUES (?, ?)");
+
+$login = "user";
+$pass = "12345";
+
+$stmt->bind_param("ss", $login, $pass );
+
+$stmt->execute()
+
 
 ?>
