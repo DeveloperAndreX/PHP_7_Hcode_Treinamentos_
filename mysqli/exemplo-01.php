@@ -22,7 +22,7 @@ if($conn->connect_error):
 else:
     echo ucwords("Connected to the database successfully!!");  
 endif;
-
+// statement prepare():
 $stmt = $conn->prepare("INSERT INTO tb_usuarios (deslogin, dessenha) VALUES (?, ?)");
 
 $login = "user";
