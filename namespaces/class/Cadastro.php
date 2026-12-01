@@ -24,19 +24,29 @@ public function getSenha():int{
 
     }
 
-public function setEmail($email){
+public function setEmail(string $email){
 
     $this->email = $email;
     }
 
-public function setNome($nome){
+public function setNome(string $nome){
 
     $this->nome = $nome;
     }
 
-public function setSenha($senha){
+public function setSenha(int $senha){
 
     $this->senha = $senha;
+
+    }
+
+    public function __toString()
+    {
+        return json_encode(array(
+            'nome'=> $this->getNome(),
+            'email' => $this->getEmail(),
+            'senha' => $this->getSenha()
+        ));
 
     }
 
