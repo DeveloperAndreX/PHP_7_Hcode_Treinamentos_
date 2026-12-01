@@ -2,13 +2,13 @@
 // poderiamos criar variaveis normais para o banco; 
 /* $*/
 
+const SERVER = '127.0.1';
+const USER = 'root';
+const PASSWORD = 'root';
+const DBNAME = 'dbphp7';
 
-define('SERVER','127.0.1');
-define('USER','root');
-define('PASSWORD','root');
-define('DB_NAME','dbphp7');
 
-$conn = new mysqli(SERVER,USER,PASSWORD,DB_NAME);
+$conn = new mysqli(SERVER,USER,PASSWORD,DBNAME);
 
 if($conn->connect_error):
     echo "Erro" . mysqli_connect_errno() . " " . mysqli_connect_errno();
