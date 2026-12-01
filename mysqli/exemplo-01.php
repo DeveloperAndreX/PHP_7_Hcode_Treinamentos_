@@ -1,14 +1,15 @@
 <?php
 // poderiamos criar variaveis normais para o banco; 
 /* $*/
+$servidor = "localhost";
+$user = "root";
+$senha = "root";
+$db_name = "dbphp7";
+$port = 3306;
 
-const SERVER = '127.0.1';
-const USER = 'root';
-const PASSWORD = 'root';
-const DBNAME = 'dbphp7';
 
 
-$conn = new mysqli(SERVER,USER,PASSWORD,DBNAME);
+$conn = new mysqli($servidor, $user, $senha, $dbname, $port);
 
 if($conn->connect_error):
     echo "Erro" . mysqli_connect_errno() . " " . mysqli_connect_errno();
