@@ -21,7 +21,7 @@ if($conn->connect_error):
     echo strtoupper("fatal Erro!!") . mysqli_connect_errno() . " <br/>" . mysqli_connect_errno();
 
 endif;
-// statement prepare():
+// com query direto:
 
 $result = $conn->query("SELECT * FROM tb_usuarios ORDER BY deslogin");
 $data = array();
@@ -29,7 +29,6 @@ $data = array();
 while($row = $result->fetch_array(MYSQLI_ASSOC)){
         array_push($data, $row);
         
-
 }
 
 echo json_encode($data);
