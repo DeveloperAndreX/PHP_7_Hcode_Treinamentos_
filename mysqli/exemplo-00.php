@@ -91,7 +91,10 @@ class UsuarioPDO {
         endif;
     }
 }      
-        
+    // vamos criar aqui abaixo: 
+    // public function read(): array {....};
+    // public function update(usuario $usuario);
+    // public function delet(int  $id): bool {....}
 
 
 
