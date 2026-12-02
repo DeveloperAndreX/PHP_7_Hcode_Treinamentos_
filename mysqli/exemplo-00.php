@@ -45,7 +45,7 @@ class Usuario {
 
 // Classe usuarioDAO com conexão PDO e exemplo do Insert: 
 
-class UsuarioPDO {
+class UsuarioPDO extends Usuario{
 
     private PDO $pdo;
 
