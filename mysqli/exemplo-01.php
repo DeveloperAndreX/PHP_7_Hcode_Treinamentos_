@@ -28,7 +28,10 @@ $stmt = $conn->prepare("INSERT INTO tb_usuarios (deslogin, dessenha) VALUES (?, 
 $login = "user";
 $pass = "12345";
 
-$stmt->bind_param("ss", $login, $pass );
+$stmt->bind_param("ss", $login, $pass);
+
+$login = "root";
+$pass = "!@#$";
 
 $stmt->execute()
 
