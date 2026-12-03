@@ -5,6 +5,7 @@ $conn = new PDO("mysql:dbname=dbphp7;host=localhost", "root", "");
 
 // criando o nosso select:
 $stmt = $conn->prepare("SELECT * FROM tb_usuarios ORDER BY deslogin");
+// $stmt = $conn->prepare("INSERT INTO tb_usuarios ('deslogin', 'dessenha') VALUES (:deslogin,:desenha)");
 
 $stmt->execute();
 
@@ -18,7 +19,7 @@ foreach($results as $row){
             echo "<strong>" .  $key . "</strong>" . $value . "<br/>";
         }
 
-    echo "-------------------------------------- <br/>";
+    echo "--------------------------------------------------------------------- <br/>";
 
 }
 
