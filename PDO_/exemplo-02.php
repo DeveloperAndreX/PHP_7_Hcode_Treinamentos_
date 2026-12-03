@@ -8,4 +8,7 @@ $stmt = $conn->prepare("INSERT INTO tb_usuarios (deslogin, dessenha) VALUES (:LO
 
 $login = "josé";
 $password = "";
+
+
+
 ?>
