@@ -1,7 +1,7 @@
 <?php
 // Começando com PDO PHP Data Object:
 
-$conn = new PDO("");
+$conn = new PDO("mysql:dbname=dbphp7;host=localhost", "root", "");
 
 if($conn === PDO::ATTR_ERRMODE || PDO::ERRMODE_EXCEPTION):
     $error = strtoupper("Fatal error Exception, PDO::ATTR_ERRMODE detected.",  );
