@@ -3,21 +3,21 @@
 
 interface Veiculo {
 
-    public function acelerar($velocidade);
-    public function frenar($velocidade);
-    public function trocaMarcha($marcha);
+    public function acelerar(string $velocidade);
+    public function frenar(string $velocidade);
+    public function trocaMarcha(string $marcha);
 
 }
 
 class Civic implements Veiculo {
 
-    public function acelerar($velocidade){
+    public function acelerar(string $velocidade){
         echo "O veiculo acelerou até: " . $velocidade . "KM/h";
     }
-    public function frenar($velocidade){
+    public function frenar(string $velocidade){
         echo "O veiculo frenou até: " . $velocidade . "KM/h";
     }
-    public function trocaMarcha($marcha){
+    public function trocaMarcha(string $marcha){
         echo "O veiculo engatou a marcha: " . $marcha . "a uma velocidade";
         
     }
@@ -30,20 +30,6 @@ echo "<br>";
 $carro->acelerar(100);
 echo "<br>";
 $carro->frenar(2);
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ?>
