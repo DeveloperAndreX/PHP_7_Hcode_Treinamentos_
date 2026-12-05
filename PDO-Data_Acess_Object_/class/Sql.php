@@ -55,18 +55,35 @@ class Sql extends PDO  {
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    // posso criar aqui o meu Create, O meu Delete, e o meu Update para inserir os dados no Banco. 
-    // Foi necessario, a correção com IA do google, pois ha coisas obsoletas do PHP 7 que Mudaram apartir do 8.0
+   
 }
 
  // tentar um metodo __toString aqui. 
  class Dados_adicionais extends Sql {
 
-    protected array $values;
+    protected string $dados1;
+    protected string $dados2;
+    protected string $dados3;
 
+    // function Construct
+        public function __construct(string $data,string $data2,string $data3)
+    {
+        $this->dados1 = $data;
+        $this->dados2 = $data2;
+        $this->dados3 = $data3;
+        
+    }
+   
     public function __toString()
     {
         
+        return $this->dados1 . ", " . $this->dados2 . ", " . $this->dados3;
+    
+        /*
+        echo ucfirst("versão do PHP: " . $this->dados1 . " <br>");
+        echo ucfirst("id do PHP Atual: " . $this->dados2 . "<br>");
+        echo ucwords("data: " . $this->dados3 . " ");
+        */
     }
 
  }
