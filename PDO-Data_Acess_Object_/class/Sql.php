@@ -59,32 +59,48 @@ class Sql extends PDO  {
 }
 
  // tentar um metodo __toString aqui. 
- class Dados_adicionais extends Sql {
+ 
+ class Dados_adicionais
+{
+    private string $version;
+    private int $php_id;
 
-    protected string $dados1;
-    protected string $dados2;
-    protected string $dados3;
-
-    // function Construct
-        public function __construct(string $data,string $data2,string $data3)
+    public function __construct(string $version, int $php_id)
     {
-        $this->dados1 = $data;
-        $this->dados2 = $data2;
-        $this->dados3 = $data3;
-        
+        $this->version = $version;
+        $this->php_id  = $php_id;
     }
-   
-    public function __toString()
+ /*
+ini
+;extension=intl
+removido para que a function IntlDateFormatter>>FULL e SHORT funcionem perfeitamente:
+Note que o Erro: Fatal error: Uncaught Error: Class "IntlDateFormatter" not found in 
+
+
+
+*/
+
+    public static function definedHour(): string
     {
-        
-        return $this->dados1 . ", " . $this->dados2 . ", " . $this->dados3;
-    
-        /*
-        echo ucfirst("versão do PHP: " . $this->dados1 . " <br>");
-        echo ucfirst("id do PHP Atual: " . $this->dados2 . "<br>");
-        echo ucwords("data: " . $this->dados3 . " ");
-        */
+        $date = new DateTime("now", new DateTimeZone('America/Sao_Paulo'));
+        $formatador = new IntlDateFormatter(
+            "pt-BR", 
+            IntlDateFormatter::FULL,
+            IntlDateFormatter::SHORT,
+            'America/Sao_Paulo'
+        );
+
+        return $formatador->format($date);
     }
 
- }
-    ?>
+    // Método mágico chamado automaticamente no "echo $obj conforme aula.;"
+    public function __toString(): string
+    {
+        return "<b>ID DO PHP: </b>" . $this->php_id . "<br/>" .
+               "<b>VERSÃO DO PHP: </b>" . $this->version . "<br/>" .
+               "<b>DATA E HORA: </b>" . self::definedHour();
+    }
+
+}
+
+?>
