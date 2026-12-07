@@ -7,6 +7,7 @@ class Usuario extends Sql {
     private ?string $deslogin;
     private ?string $dessenha;
     private DateTime $dtcadastro;
+    private ?string $idade;
 
     // getters and setters: 
     public function getIdusuario():?int{
@@ -35,6 +36,17 @@ class Usuario extends Sql {
    
     }
 
+    public function setIdade(?string $value){
+
+        $this->idade = $value;
+
+    }
+
+    public function getIdade(): string{
+
+        return $this->idade;
+    }
+
     public function setDessenha( ?string $value){
 
         $this->dessenha = $value;
@@ -51,6 +63,8 @@ class Usuario extends Sql {
         $this->dtcadastro = $value;
     }
 
+    
+
     public function loadByid($id){
 
         $sql = new Sql();
@@ -65,6 +79,7 @@ class Usuario extends Sql {
                 $this->setIdusuario($row['idusuario']);
                 $this->setDeslogin($row['deslogin']);
                 $this->setDessenha($row['dessenha']);
+                $this->setIdade($row['idade']);
                 $this->setDtcadastro(new datetime($row['dtcadastro']));
             endif;
         
@@ -77,7 +92,46 @@ class Usuario extends Sql {
 
         return $sql->select("SELECT * FROM tb_usuarios ORDER BY idusuario");
     }
+    // metodo que busca um usuario:
+
+    public static function search(string $login){
         
+        $sql = new Sql();
+        // devemos substituir %. $login . $login por "%{$login}%"  Cuidado, pois no Curso de PHP 7 e utilizado isso.
+        // ERRO: 
+        return $sql->select("SELECT * FROM tb_usuarios WHERE deslogin LIKE :SEARCH ORDER BY deslogin", array(
+            // aqui dentro vamos passar um array:
+            ':SEARCH' =>"%{$login}%"
+
+        ));
+    }
+
+    // Esse metodo aqui, obtem os dados do usuario Autenticado,
+    // passar o login e a senha corretos para carregar os dados usuario:
+
+    public function login(?string $login, ?string $password){
+
+             $sql = new Sql();
+
+        $results = $sql->select("SELECT * FROM tb_usuarios WHERE deslogin = :LOGIN AND dessenha = :PASSWORD", array(
+            "LOGIN" => $login,
+            "PASSWORD" => $password
+            ));
+
+            if(count($results) > 0 ):
+                $row = $results[0];
+
+                $this->setIdusuario($row['idusuario']);
+                $this->setDeslogin($row['deslogin']);
+                $this->setDessenha($row['dessenha']);
+                $this->setIdade($row['idade']);
+                $this->setDtcadastro(new datetime($row['dtcadastro']));
+            else:
+                // caso não tenha, vamos estourar um erro, uma Exception:
+                throw new Exception("Login ou Senha Invalidos!");
+            endif;
+
+    }
 
     public function __toString()
     {
@@ -85,6 +139,7 @@ class Usuario extends Sql {
             "Idusuario" => $this->getIdusuario(),
             "Login" => $this->getDeslogin(),
             "Senha" => $this->getDessenha(),
+            "Idade" => $this->getIdade(),
             "Dtcadastro" => $this->getDtcadastro()->format("d/m/Y H:i:s")
             //date_format("d/m/Y H:i:s");
             //
