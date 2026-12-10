@@ -6,12 +6,13 @@ require_once ("add_info.php");
 
 // variaveis de versão:
 
-$version = PHP_VERSION;
-$php_id = PHP_VERSION_ID;
+//$version = PHP_VERSION;
+//$php_id = PHP_VERSION_ID;
 
-$sql = new  Sql(); // instanciando o Objeto; 
-$obj = new Dados_adicionais($version, $php_id); // instanciando objeto.
-$root = new Usuario();
+//$sql = new  Sql(); // instanciando o Objeto; 
+//$obj = new Dados_adicionais($version, $php_id); // instanciando objeto.
+
+//$root = new Usuario();
 
 // carrega um usuario;
 //$root->loadByid(3);
@@ -26,13 +27,29 @@ $root = new Usuario();
 //echo json_encode($search);
 
 //carrega um usuario usando um login e a senha
-$usuario = new Usuario();
-$usuario->login("anderson","134655");
+//$usuario = new Usuario();
+//$usuario->login("anderson","134655");
 
-echo $usuario;
-echo "<br>";
-echo $obj; // usando o metodo toString();
-echo "<br>";
-echo "<hr>";
+//echo $usuario;
+
+//$aluno = new Usuario("Aluno", "@lun0");
+//$aluno->insert();
+//echo $aluno;
+
+$update = new Usuario();
+
+//$update->loadByid(2);
+$update->update("Melissa","!@#$$%%&");
+//echo $update;
+$update  = Usuario::getList();
+echo json_encode($update);
+
+//$update->update("andre", "1235546");
+//echo $update; 
+
+//echo "<br>";
+//echo $obj; // usando o metodo toString();
+//echo "<br>";
+//echo "<hr>";
 
 ?>
