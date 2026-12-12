@@ -43,6 +43,7 @@ $update->update("Melissa","!@#$$%%&");
 //echo $update;
 $update  = Usuario::getList();
 echo json_encode($update);
+echo "<br/>";
 echo $obj;
 
 
