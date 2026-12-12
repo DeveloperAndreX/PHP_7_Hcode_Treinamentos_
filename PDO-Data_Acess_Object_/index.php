@@ -46,7 +46,6 @@ echo json_encode($update);
 
 //$update->update("andre", "1235546");
 //echo $update; 
-
 //echo "<br>";
 //echo $obj; // usando o metodo toString();
 //echo "<br>";
