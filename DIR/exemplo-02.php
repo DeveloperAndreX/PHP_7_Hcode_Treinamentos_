@@ -1,6 +1,6 @@
 <?php
 // manipulando arquivos em PHP;
-
+/*
 
 $images = scandir("images"); //isso vai me retornar um array;
 
@@ -14,7 +14,7 @@ foreach($images as $img){
 
         $info = pathinfo($filename);
 
-        var_dump($info);
+        //var_dump($info);
 
         array_push($data, $info);
 
@@ -23,6 +23,32 @@ foreach($images as $img){
 
 }
 
+echo json_encode($data);
+*/
+
+
+$dir = "images";
+$images = scandir($dir);
+
+$data = array();
+
+if ($images !== false) {
+    foreach ($images as $img) {
+        if (!in_array($img, array(".", ".."))) {
+            $filename = $dir . DIRECTORY_SEPARATOR . $img;
+
+            if (is_file($filename)) {
+                $info = pathinfo($filename);
+                $info["size"] = filesize($filename);
+                $info["modified"] = date("d/m/Y H:i:s", filemtime($filename));
+
+                array_push($data, $info);
+            }
+        }
+    }
+}
+
+header("Content-Type: application/json; charset=utf-8");
 echo json_encode($data);
 
 //echo json_encode();
