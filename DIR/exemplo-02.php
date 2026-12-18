@@ -40,9 +40,12 @@ if ($images !== false) {
 
             if (is_file($filename)) {
                 // unica mudança aqui e a forma de mostrar as informações
-                $info = pathinfo($filename);
+                $info = pathinfo($filename); //caminho;
                 $info["tamanho"] = filesize($filename);
                 $info["data de modificação"] = date("d/m/Y H:i:s", filemtime($filename));
+                $info["url"] = "http://localhost/DIR" . $filename;
+                
+
 
                 array_push($data, $info);
             }
