@@ -24,6 +24,7 @@ foreach($images as $img){
 }
 
 echo json_encode($data);
+
 */
 
 
@@ -38,9 +39,10 @@ if ($images !== false) {
             $filename = $dir . DIRECTORY_SEPARATOR . $img;
 
             if (is_file($filename)) {
+                // unica mudança aqui e a forma de mostrar as informações
                 $info = pathinfo($filename);
-                $info["size"] = filesize($filename);
-                $info["modified"] = date("d/m/Y H:i:s", filemtime($filename));
+                $info["tamanho"] = filesize($filename);
+                $info["data de modificação"] = date("d/m/Y H:i:s", filemtime($filename));
 
                 array_push($data, $info);
             }
@@ -49,6 +51,7 @@ if ($images !== false) {
 }
 
 header("Content-Type: application/json; charset=utf-8");
+
 echo json_encode($data);
 
 //echo json_encode();
