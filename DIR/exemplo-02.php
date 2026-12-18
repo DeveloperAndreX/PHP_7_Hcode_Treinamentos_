@@ -43,8 +43,8 @@ if ($images !== false) {
                 $info = pathinfo($filename); //caminho;
                 $info["tamanho"] = filesize($filename);
                 $info["data de modificação"] = date("d/m/Y H:i:s", filemtime($filename));
-                $info["url"] = "http://localhost/DIR" . $filename;
-                
+                $info["url"] = "http://localhost:8080/PHP_7_Zero_ao_Profissional_Hcode_Treinamentos/DIR/" . str_replace("\\", "/",  $filename);
+
 
 
                 array_push($data, $info);
