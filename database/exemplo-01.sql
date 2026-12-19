@@ -8,6 +8,7 @@ dtcadastro TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP()
 );
 
 USE dbphp7;
+
 INSERT INTO tb_usuarios (deslogin, dessenha) VALUES('root', '"!@#$');
 SELECT * FROM tb_usuarios;
 UPDATE tb_usuarios SET dessenha = '123456' WHERE idusuario = 1;
