@@ -2,8 +2,11 @@
 // entendendo a logica e o jogo orientado a Objetos
 /**
  * Esse e um metodo de pagamento usando PHP. 
+ * exemplo criado com IA para fins academicos, conectando a API do Mercado Pago
+ * documentação do API do mercado Pago;
  */
-
+$documentation_API = fopen("","");
+// The MercadoPago API has detailed documentation available.
 
 declare(strict_types=1); // declare strict types para garantir a tipagem rigorosa.  
 
