@@ -17,8 +17,8 @@ foreach($results as $row){
         foreach($row as $key => $value){             //$key sera o nome da coluna, e $value sera o que foi digitado
 
             echo "<strong>" .  $key . "</strong>" . $value . "<br/>";
-            echo "<br>";
-        }
+            
+            }
 
     echo "--------------------------------------------------------------------- <br/>";
 
