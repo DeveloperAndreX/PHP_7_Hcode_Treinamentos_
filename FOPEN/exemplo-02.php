@@ -1,4 +1,5 @@
 <?php
+
 include_once("config.php");
 
 $sql = new Sql();
@@ -14,7 +15,9 @@ foreach ($usuarios[0] as $key => $value) {
 
 // crio a variavel file:
 
-$file = fopen("usuarios.csv", "w+")
+$file = fopen("usuarios.csv", "w+"); 
+
+fwrite($file, implode(",", $headers) . "\r\n" );
 
 foreach ($usuarios as $key => $value) {
 
@@ -23,6 +26,9 @@ foreach ($usuarios as $key => $value) {
       foreach ($row as $key => $value) {
 
         array_push($data, $value);
-      }
-}
+      } # end foreach de coluna
+
+      fwrite($file,  implode( ',', $data) . "\n\n");
+
+} # end foreach de linha
 ?>
