@@ -11,5 +11,5 @@ $mimetype = $fileinfo->file($filename);
 $base64encode =  " data: ". $mimetype . ";base64," . $base64;
 ?>
 
-<a href="<? $base64encode ?>" target="_blank">Link para Imagens</a>
-<img src="<? $base64encode ?>"
+<a href="<?=$base64encode ?>" target="_blank">Link para Imagens</a>
+<img src="<?=$base64encode ?>"
