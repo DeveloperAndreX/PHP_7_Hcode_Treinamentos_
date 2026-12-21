@@ -14,7 +14,7 @@ if(file_exists($filename)) {
     //var_dump($headers);
 }
 
-(array)$results = $headers;
+$results = $headers;
     
 echo json_encode($results);
 
