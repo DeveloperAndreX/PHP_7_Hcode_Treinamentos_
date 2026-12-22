@@ -1,8 +1,8 @@
 <?php
 // Trata erros Fatais -> FATAL ERRORS
 
-function exception_handler(Throwable $e){
-     echo json_encode(array(
+function exception_handler(Throwable $e) {
+    echo json_encode(array(
         "code" => $e->getCode(),
         "message" => $e->getMessage(),
         "line" => $e->getLine(),
@@ -11,7 +11,7 @@ function exception_handler(Throwable $e){
 }
 
 // Trata Warnnings e Erros mais basicos;
-function error_handler(?string $code, ?string $message,?string $file,?string $line){
+function error_handler(int $code, ?string $message,?string $file, int $line){
 
     echo json_encode(array(
         "code" => $code,
@@ -21,7 +21,7 @@ function error_handler(?string $code, ?string $message,?string $file,?string $li
     ));
 }
 
-set_exception_handler("error_handler");
+set_exception_handler("exception_handler");
 set_error_handler("error_handler");
 
 echo $variavelInexistente; //erro Warnning e Notices;
