@@ -1,0 +1,12 @@
+<?php
+// Bibliotecas GD:
+
+
+
+
+
+
+
+
+
+?>
