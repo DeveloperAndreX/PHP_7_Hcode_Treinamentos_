@@ -21,6 +21,12 @@ set curl_multi_remove_handle was called for each a they. */
 
 //curl_close($ch);   //depreciated in PHP 8.5.0;
 
-unset($ch); // Opcional: libera a memória imediatamente
+unset($ch); // Opcional: libera a memória imediatamente.
+
+$data = json_decode($response);
+
+
+
 ?> 
-<p><?= $msg ?></p>
+<p><?= $msg; ?></p><br>
+<p><?= print_r($data); ?></p>
