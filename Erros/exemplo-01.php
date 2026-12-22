@@ -24,7 +24,7 @@ function error_handler(int $code, ?string $message,?string $file, int $line){
 set_exception_handler("exception_handler");
 set_error_handler("error_handler");
 
-echo $variavelInexistente; //erro Warnning e Notices;
+//echo $variavelInexistente; //erro Warnning e Notices;
 echo (100 / 0); //fatal erros 
 
 ?>
