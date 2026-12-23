@@ -6,8 +6,4 @@ header("Content-Type: image/png");
 
 
 
-
-
-
-
 ?>
