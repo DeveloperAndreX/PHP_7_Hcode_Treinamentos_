@@ -16,5 +16,11 @@ imagestring($image, 3, 440, 370, "Concluido em: " . date("d/m/Y"), $title_color)
 header("Content-type: image/jpeg");
 
 
+imagejpeg($image);
+
+
+imagedestroy($image);
+
+
 
 ?>
