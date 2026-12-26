@@ -12,8 +12,16 @@ $new_hight = 256;
 
 list($old_width, $old_hight) = getimagesize($file);
 
-$nem_image = imagecreatetruecolor($new_width, $new_hight);
+$new_image = imagecreatetruecolor($new_width, $new_hight);
 $old_image = imagecreatefromjpeg($file);
 
+//função da biblioteca GD:
+
+imagecopyresampled($new_image,$old_image,0, 0, 0, 0, $new_width, $new_hight, $old_width, $old_hight);
+
+imagejpeg($new_image);
+
+imagedestroy($old_image);
+imagedestroy($new_image);
 
 ?>
