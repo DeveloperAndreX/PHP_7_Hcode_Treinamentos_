@@ -1,0 +1,13 @@
+<?php
+// ARQUIVO INDEX.PHP 
+
+
+
+
+
+
+
+
+
+
+?>
