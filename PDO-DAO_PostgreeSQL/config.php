@@ -3,7 +3,17 @@
 // Vamos utilizar um arquivo de conexão maus moderno com PSR4
 
 
+
 /** @param string composer.json  */
+/** @example Alterando aqui abaixo   */
+
+// Carrega automaticamente todas as classes mapeadas via PSR-4 no composer.json
+require_once __DIR__ . '/vendor/autoload.php';
+
+// Configurações globais do sistema (opcional);
+date_default_timezone_set('America/Sao_Paulo');
+
+
 /*
 {
     "name": "seu-usuario/projeto-php7-dao",

@@ -1,9 +1,13 @@
 <?php
-//ARQUIVO DE CONEXÃO COM O POSTGREE:
 
-class Sql extends PDO {
+namespace App;
 
-    private $conn;
+use PDO;
+use PDOException;
+
+class Postgres extends PDO
+{
+     private $conn;
 
     public function __construct()
     {
@@ -24,7 +28,15 @@ class Sql extends PDO {
 
      // Seus outros métodos (execQuery, setParams, select) continuam iguais...
      // criando os meus metodos no padrão do PHP 8.2 e PHP 8+;
+    
 }
+
+//ARQUIVO DE CONEXÃO COM O POSTGREE:
+
+
+
+   
+
 
 
 ?>
