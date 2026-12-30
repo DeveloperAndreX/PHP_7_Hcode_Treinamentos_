@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'hcode\\' => array($vendorDir . '/hcode/php-classes/src'),
+    'Hcode\\' => array($vendorDir . '/Hcode/php-classes/src'),
 );

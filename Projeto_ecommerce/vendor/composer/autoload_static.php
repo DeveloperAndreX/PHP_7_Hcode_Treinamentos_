@@ -7,16 +7,16 @@ namespace Composer\Autoload;
 class ComposerStaticInit3db72e51f095e947687adea1c69a1bf1
 {
     public static $prefixLengthsPsr4 = array (
-        'h' =>
+        'H' =>
         array (
-            'hcode\\' => 6,
+            'Hcode\\' => 6,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'hcode\\' =>
+        'Hcode\\' =>
         array (
-            0 => __DIR__ . '/..' . '/hcode/php-classes/src',
+            0 => __DIR__ . '/..' . '/Hcode/php-classes/src',
         ),
     );
 
