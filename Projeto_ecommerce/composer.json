@@ -19,8 +19,9 @@
         }
     },
     "autoload": {
-        "psr-4": {
-            "": "vendor/hcodebr/php-classes/src/"
-        }
+    "psr-4": {
+        "Hcode\\": "vendor/Hcode/php-classes/src/"
     }
+}
+
 }
