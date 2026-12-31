@@ -350,3 +350,6 @@ WHERE a.iduser = viduser;
 END;
 $$;
 
+
+/* END OF FILE DB */
+
