@@ -9,12 +9,20 @@ use Rain\Tpl;
 
 // Vamos criar agora nossa classe page:
 
-class page {
+Class page {
 
     // Criaremos o metodo magico construtor:
 
     public function __construct()
     {
+        // config
+	
+    $config = array(
+             "tpl_dir"   => dirname(__DIR__) . "/views/",
+             "cache_dir" => dirname(__DIR__) . "/views-cache/",
+             "debug"     => false
+             );
+	        Tpl::configure( $config );
         
     }
 
@@ -22,7 +30,6 @@ class page {
     {
         
     }
-
 
 }
 
