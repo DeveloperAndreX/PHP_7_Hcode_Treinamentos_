@@ -3,25 +3,33 @@
     <head>
         <meta charset="UTF-8">
       <!-- Padrão moderno (PNG) -->
-      <link rel="icon" type="image/png" sizes="32x32" href="vendor/favicons/market.png?v=2">
+        <link rel="icon" type="image/png" sizes="32x32" href="vendor/favicons/market.png?v=2">
         <title>MarketPlace Store</title>
 
+        <!-- Google Fontes (Otimizado com Modificações no CSS)-->
+         <link rel="preconnect" href="https://googleapis.com">
+         <link rel="preconnect" href="https://gstatic.com" crossorigin>
+         <link href="https://googleapis.com" rel="stylesheet">
 <!---------------------------------------------------------------------------------------------------------------->
-<!-- Google Fonts -->
-    <link href='http://fonts.googleapis.com/css?family=Titillium+Web:400,200,300,700,600' rel='stylesheet' type='text/css'>
+
+<!-- Google Fonts antigo -->
+    
+    <!-- <link href='http://fonts.googleapis.com/css?family=Titillium+Web:400,200,300,700,600' rel='stylesheet' type='text/css'>
     <link href='http://fonts.googleapis.com/css?family=Roboto+Condensed:400,700,300' rel='stylesheet' type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+    <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>  -->
+
     
     <!-- Bootstrap -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+     <!-- ALTERADO IMAGEM SRC -->
+    <link rel="stylesheet" href="/resource/site/css/bootstrap.min.css">
     
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="/resource/site/css/font-awesome.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/owl.carousel.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="/resource/site/css/owl.carousel.css">
+    <link rel="stylesheet" href="/resource/site/css/style.css">
+    <link rel="stylesheet" href="/resource/site/css/responsive.css">
 
     <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -77,7 +85,9 @@
             <div class="row">
                 <div class="col-sm-6">
                     <div class="logo">
-                        <h1><a href="#"><img src="img/logo.png"></a></h1>
+                        <!-- ALTERADO IMAGEM SRC -->
+
+                        <h1><a href="#"><img src="/resource/site/img2/logo.png"></a></h1>
                     </div>
                 </div>
                 

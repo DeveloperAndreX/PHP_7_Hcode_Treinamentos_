@@ -3,7 +3,8 @@
 			<div class="block-slider block-slider4">
 				<ul class="" id="bxslider-home4">
 					<li>
-						<img src="img/h4-slide.png" alt="Slide">
+                        <!-- ALTERADO SRC CAMINHO  1° -->
+						<img src="/resource/site/img2/h4-slide.png" alt="Slide">
 						<div class="caption-group">
 							<h2 class="caption title">
 								iPhone <span class="primary">6 <strong>Plus</strong></span>
@@ -12,7 +13,8 @@
 							<a class="caption button-radius" href="#"><span class="icon"></span>Comprar</a>
 						</div>
 					</li>
-					<li><img src="img/h4-slide2.png" alt="Slide">
+                        <!-- ALTERADO SRC CAMINHO  1° -->
+					<li><img src="/resource/site/img2/h4-slide2.png" alt="Slide">
 						<div class="caption-group">
 							<h2 class="caption title">
 								by one, get one <span class="primary">50% <strong>off</strong></span>
@@ -21,7 +23,8 @@
 							<a class="caption button-radius" href="#"><span class="icon"></span>Comprar</a>
 						</div>
 					</li>
-					<li><img src="img/h4-slide3.png" alt="Slide">
+                        <!-- ALTERADO SRC CAMINHO  1° -->
+					<li><img src="/resource/site/img2/h4-slide3.png" alt="Slide">
 						<div class="caption-group">
 							<h2 class="caption title">
 								Apple <span class="primary">Store <strong>Ipod</strong></span>
@@ -30,7 +33,8 @@
 							<a class="caption button-radius" href="#"><span class="icon"></span>Comprar</a>
 						</div>
 					</li>
-					<li><img src="img/h4-slide4.png" alt="Slide">
+                        <!-- ALTERADO SRC CAMINHO  1° -->
+					<li><img src="/resource/site/img2/h4-slide4.png" alt="Slide">
 						<div class="caption-group">
 						  <h2 class="caption title">
 								Apple <span class="primary">Store <strong>Ipod</strong></span>
@@ -86,7 +90,8 @@
                         <div class="product-carousel">
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-1.jpg" alt="">
+                                    <!--  ALTERADO O SRC IMAGEM -->
+                                    <img src="/resource/site/img2/product-1.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -101,7 +106,8 @@
                             </div>
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-2.jpg" alt="">
+                                    <!-- ALTERADO SRC IMAGEM -->
+                                    <img src="/resource/site/img2/product-2.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -115,7 +121,8 @@
                             </div>
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-3.jpg" alt="">
+                                    <!-- ALTERADO IMAGEM SRC -->
+                                    <img src="/resource/site/img2/product-3.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -130,7 +137,8 @@
                             </div>
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-4.jpg" alt="">
+                                    <!-- ALTERADO IMAGEM SRC -->
+                                    <img src="/resource/site/img2/product-4.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -145,7 +153,8 @@
                             </div>
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-5.jpg" alt="">
+                                    <!-- ALTERADO IMAGEM SRC-->
+                                    <img src="/resource/site/img2/product-5.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -160,7 +169,8 @@
                             </div>
                             <div class="single-product">
                                 <div class="product-f-image">
-                                    <img src="img/product-6.jpg" alt="">
+                                    <!-- ALTERADO IMAGEM SRC -->
+                                    <img src="/resource/site/img2/product-6.jpg" alt="">
                                     <div class="product-hover">
                                         <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
                                         <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
@@ -187,14 +197,15 @@
                 <div class="col-md-12">
                     <div class="brand-wrapper">
                         <div class="brand-list">
-                            <img src="img/brand1.png" alt="">
-                            <img src="img/brand2.png" alt="">
-                            <img src="img/brand3.png" alt="">
-                            <img src="img/brand4.png" alt="">
-                            <img src="img/brand5.png" alt="">
-                            <img src="img/brand6.png" alt="">
-                            <img src="img/brand1.png" alt="">
-                            <img src="img/brand2.png" alt="">                            
+                            <!-- ALTERADO IMAGEM SRC -->
+                            <img src="/resource/site/img2/brand1.png" alt="">
+                            <img src="/resource/site/img2/brand2.png" alt="">
+                            <img src="/resource/site/img2/brand3.png" alt="">
+                            <img src="/resource/site/img2/brand4.png" alt="">
+                            <img src="/resource/site/img2/brand5.png" alt="">
+                            <img src="/resource/site/img2/brand6.png" alt="">
+                            <img src="/resource/site/img2/brand1.png" alt="">
+                            <img src="/resource/site/img2/brand2.png" alt="">                            
                         </div>
                     </div>
                 </div>
