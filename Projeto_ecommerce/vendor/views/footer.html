@@ -59,7 +59,7 @@
             <div class="row">
                 <div class="col-md-8">
                     <div class="copyright">
-                        <p>&copy; 2017 Hcode Treinamentos. <a href="http://www.hcode.com.br" target="_blank">hcode.com.br</a></p>
+                        <p>&copy; 2027 Projeto Criado by Andre Panizza. <a href="https://github.com/DeveloperAndreX" target="_blank">github.com/DeveloperAndreX</a></p>
                     </div>
                 </div>
                 
