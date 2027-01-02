@@ -91,78 +91,78 @@
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-1.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">Samsung Galaxy S26 Ultra</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 7.499,00</ins> <del>R$ 8.299,00</del>
+                                <ins>R$ 6.100,00</ins> <del>R$ 8.299,00</del>
                             </div> 
                         </div>
                         <div class="single-product">
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-2.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">Microsoft Lumia 950 XL</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 2.899,00</ins> <del>R$ 3.199,00</del>
+                                <ins>R$ 2.200,00</ins> <del>R$ 3.199,00</del>
                             </div> 
                         </div>
                         <div class="single-product">
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-3.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">LG Velvet 5G</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 2.400,00</ins> <del>R$ 2.650,00</del>
+                                <ins>R$ 2.100,00</ins> <del>R$ 2.650,00</del>
                             </div>                                 
                         </div>
                         <div class="single-product">
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-4.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">Sony Xperia 1 VIII</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 5.200,00</ins> <del>R$ 5.600,00</del>
+                                <ins>R$ 2.500,00</ins> <del>R$ 5.600,00</del>
                             </div>                            
                         </div>
                         <div class="single-product">
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-5.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">iPhone 18 Pro Max</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 9.499,00</ins> <del>R$ 10.299,00</del>
+                                <ins>R$ 7.200,00</ins> <del>R$ 8.000,00</del>
                             </div>                                 
                         </div>
                         <div class="single-product">
                             <div class="product-f-image">
                                 <img src="vendor/resource/site/img2/product-6.png" alt="">
                                 <div class="product-hover">
-                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add to cart</a>
-                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> See details</a>
+                                    <a href="#" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Comprar </a>
+                                    <a href="#" class="view-details-link"><i class="fa fa-link"></i> Ver detalhes</a>
                                 </div>
                             </div>
                             <h2><a href="#">Samsung Galaxy S26 Ultra + S Pen</a></h2>
                             <div class="product-carousel-price">
-                                <ins>R$ 7.899,00</ins>
+                                <ins>R$ 5.000,00</ins>
                             </div>                            
                         </div>
                     </div>
@@ -179,19 +179,17 @@
             <div class="col-md-12">
                 <div class="brand-wrapper">
                     <div class="brand-list">
-                        <img src="vendor/resource/site/img2/brand1.png" alt="">
-                        <img src="vendor/resource/site/img2/brand2.png" alt="">
-                        <img src="vendor/resource/site/img2/brand3.png" alt="">
-                        <img src="vendor/resource/site/img2/brand4.png" alt="">
-                        <img src="vendor/resource/site/img2/brand5.png" alt="">
-                        <img src="vendor/resource/site/img2/brand6.png" alt="">
-                        <img src="vendor/resource/site/img2/brand1.png" alt="">
-                        <img src="vendor/resource/site/img2/brand1.png" alt="">
-                        <img src="vendor/resource/site/img2/brand2.png" alt="">                            
+                        <img src="vendor/resource/site/img2/brand1.png" alt="Nokia">
+                        <img src="vendor/resource/site/img2/brand2.png" alt="Canon">
+                        <img src="vendor/resource/site/img2/brand3.png" alt="Samsung">
+                        <img src="vendor/resource/site/img2/brand4.png" alt="Apple">
+                        <img src="vendor/resource/site/img2/brand5.png" alt="Motorola">
+                        <img src="vendor/resource/site/img2/brand6.png" alt="LG">
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </div> <!-- End brands area -->
+
 

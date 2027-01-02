@@ -6,7 +6,7 @@ jQuery(document).ready(function($){
     
     
     $('.product-carousel').owlCarousel({
-        loop:true,
+        loop:true,  // alteração para bloquear o carrocel dos produtos.
         nav:true,
         margin:20,
         responsiveClass:true,

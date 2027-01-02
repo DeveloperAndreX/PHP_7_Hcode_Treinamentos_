@@ -1212,6 +1212,13 @@ div.cart-collaterals ul.products li.product:hover .add_to_cart_button{background
     background-color: #fff;
 }
 /* Evita que os slides fiquem empilhados antes do JS carregar */
-#bxslider-home4 > li:not(:first-child) {
+/*#bxslider-home4 > li:not(:first-child) {
     display: none;
 }
+    */
+    /* Ajusta o tamanho da fonte dos botões traduzidos nos cards */
+.product-hover a {
+    font-size: 12px;
+    padding: 9px 6px;
+}
+
