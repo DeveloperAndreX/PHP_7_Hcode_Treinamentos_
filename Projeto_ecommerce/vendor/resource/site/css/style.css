@@ -237,11 +237,27 @@ z-index: 999;}
 .block-slider .bx-pager-item a.active{
 	background: #1bd172;
 }
+/*Bloco do Slider proximo ao Iphone: */
+/* Afasta o texto e o botão "Comprar" da legenda da imagem do banner */
+
+/*
+.block-slider .caption-group {
+    right: 6%;
+}
+
+@media (min-width: 992px) {
+    .block-slider .caption-group {
+        right: 8%;
+    }
+}
+*/
+
 .block-slider .caption-group{
 	position: absolute;
     top: 26%;
-    right: 16%;
+    right:8%;
 }
+
 .block-slider .caption-group .title{
 	margin: 0;
 }
@@ -1194,4 +1210,8 @@ div.cart-collaterals ul.products li.product:hover .add_to_cart_button{background
     width: 90px;
     object-fit: contain;
     background-color: #fff;
+}
+/* Evita que os slides fiquem empilhados antes do JS carregar */
+#bxslider-home4 > li:not(:first-child) {
+    display: none;
 }

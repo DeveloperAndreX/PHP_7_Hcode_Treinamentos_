@@ -1182,3 +1182,7 @@ color: #e67e22;
     object-fit: contain;
     background-color: #fff;
 }
+/* Evita que os slides fiquem empilhados antes do JS carregar */
+#bxslider-home4 > li:not(:first-child) {
+    display: none;
+}
