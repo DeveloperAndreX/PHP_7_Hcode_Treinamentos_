@@ -19,8 +19,8 @@ class Page {
         $this->options = array_merge($this->defaults, $opts);
 
         $config = array(
-            "tpl_dir"   => dirname(__DIR__, 4) . "/views/",
-            "cache_dir" => dirname(__DIR__, 4) . "/views-cache/",
+            "tpl_dir"   => dirname(__DIR__, 3) . "/views/",
+            "cache_dir" => dirname(__DIR__, 3) . "/views-cache/",
             "debug"     => true
         );
 
