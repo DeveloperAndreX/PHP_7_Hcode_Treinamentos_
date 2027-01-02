@@ -61,13 +61,9 @@ class Page {
     }
 
     public function __destruct()
-    {
-        // vamos criar o Footer:  Onde queremos o Rodapé com JS, e todas as paginas que se repetem;
-
-        $this->tpl->draw("footer");
-
-        
-    }
-
+	{
+		// vamos criar o Footer: Onde queremos o Rodapé com JS, e todas as paginas que se repetem;
+		$this->tpl->draw("footer");
+	}
 }
 
