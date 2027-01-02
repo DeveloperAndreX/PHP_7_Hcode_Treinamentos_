@@ -76,10 +76,13 @@
     </div> <!-- End footer bottom area -->
    
     <!-- jQuery 1.11.1 Local (sem depender de link externo) -->
-    <script src="vendor/resource/site/js/jquery.min.js"></script>
-      
+    <!--<script src="vendor/resource/site/js/jquery.min.js"></script> -->
+     <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
     <!-- Bootstrap 3.2.0 Local -->
-    <script src="vendor/resource/site/js/bootstrap.min.js"></script>
+    <!--<script src="vendor/resource/site/js/bootstrap.min.js"></script> -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+
     
     <!-- jQuery sticky menu -->
     <script src="vendor/resource/site/js/owl.carousel.min.js"></script>
