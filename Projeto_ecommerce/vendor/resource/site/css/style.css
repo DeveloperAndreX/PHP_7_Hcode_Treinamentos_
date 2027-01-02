@@ -1144,3 +1144,54 @@ div.cart-collaterals ul.products li.product:hover .add_to_cart_button{background
 .pagination > li > a, .pagination > li > span {
   color: #e67e22;
 }
+
+/* =========================================================
+   PADRONIZAÇÃO DE TAMANHO DAS IMAGENS NOVAS
+   ========================================================= */
+
+/* 1. Logotipo no cabeçalho */
+.logo h1 img {
+    max-height: 75px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* 2. Banners do Slider Principal */
+.block-slider img {
+    max-height: 360px;
+    width: 100%;
+    object-fit: cover; /* Mantém a proporção sem esticar */
+}
+
+/* 3. Vitrine de Produtos (product-1.png a product-6.png) */
+.product-f-image {
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.product-f-image img {
+    max-height: 240px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* 4. Carrossel de Marcas (brand1.png a brand6.png) */
+.brand-list img {
+    max-height: 65px;
+    width: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* 5. Miniaturas da seção Mais Vendidos / Top Sellers (product-thumb) */
+.product-thumb {
+    height: 90px;
+    width: 90px;
+    object-fit: contain;
+    background-color: #fff;
+}
